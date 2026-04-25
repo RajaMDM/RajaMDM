@@ -34,7 +34,7 @@ These are real, deployed, and (mostly) free to try.
 ### ⚗️ The MDM Lab — *formerly The Data Alchemist*
 **Live:** [data-alchemist.raja-cloudmdm.workers.dev](https://data-alchemist.raja-cloudmdm.workers.dev) · **Repo:** private (link is the product)
 
-The world's first AI-powered learning and practice platform for data management professionals. 7 modules, 84 topics, 9 enterprise project simulations (DPR Lab) where AI teammates push back on your decisions, 9 AI workbenches that generate real deliverables, 11-role MDM team diagnostic (Role X-Ray), 12 AI models behind a fallback chain, full UI in 7 languages including RTL Arabic. Sign in with Google, no API keys, no credit cards. Two-route deployment on Cloudflare Workers — public marketing landing at `/`, authenticated app at `/app`.
+An AI-powered learning and practice platform for data management. 7 modules, 84 topics, 9 enterprise project simulations (DPR Lab) where AI teammates push back on your decisions, 9 AI workbenches, an 11-role MDM team diagnostic (Role X-Ray), 12 AI models behind a fallback chain, full UI in 7 languages including RTL Arabic. Sign in with Google, no API keys, no credit cards. Two-route deployment on Cloudflare Workers — public marketing landing at `/`, authenticated app at `/app`.
 
 ### 🧠 BrainDrop — AI Study Companion for CBSE
 **Live:** [rajamdm.github.io/braindrop](https://rajamdm.github.io/braindrop) · **Repo:** [braindrop](https://github.com/RajaMDM/braindrop)
@@ -64,7 +64,7 @@ A persona-driven AI math tutor for CBSE Grade 10. Sharp, direct, slightly compet
 ### 🧪 SYNAPTIQ — The Architect's Lab Component
 **Repo:** [synaptiq](https://github.com/RajaMDM/synaptiq) · MIT-licensed · React drop-in
 
-A senior-architect-grade interactive walkthrough of the modern data lifecycle — Sources, ETL/ELT, Data Quality, MDM, Consumption, Reverse Sync — packaged as a single React component you can drop into any training site, internal wiki, or onboarding flow. Each stage has deep-dive cards, scenario exercises (FinTrust Bank, RetailMax), board-style quizzes, and a zone-based architecture diagram. Different distribution from The MDM Lab on purpose: where MDM Lab is the SaaS surface you log into, SYNAPTIQ is the **headless reference component** you embed.
+A single React component covering the data lifecycle — Sources, ETL/ELT, Data Quality, MDM, Consumption, Reverse Sync. Each stage has content cards, a scenario exercise (FinTrust Bank, RetailMax), a five-question quiz, and a zone-based architecture diagram. Different distribution from MDM Lab: MDM Lab is the SaaS you log into, SYNAPTIQ is the file you embed in your own React app.
 
 ### 🎒 Data Management Training Portal (MkDocs)
 **Repo:** [data-management-academy](https://github.com/RajaMDM/data-management-academy)
@@ -85,7 +85,7 @@ Not every idea ships on the first weekend. Some are half-coded, some are still o
 ### Noesis — next-gen Data Management portal
 **Repo:** [noesis](https://github.com/RajaMDM/noesis) · Status: ideated and scaffolded · paused
 
-The intended next-gen successor to The MDM Lab. Full GSD-planned spec (PROJECT.md / REQUIREMENTS.md / ROADMAP.md) for a Next.js portal with **BYOK** (users supply their own AI key, never touches my server) and a novel **Socratic Dialogue mode** where the AI is constrained to *only* ask questions until the learner reaches insight on their own. Scaffold is in place, planning is done, build is paused — current MDM Lab work is the priority.
+A planned alternative to The MDM Lab with two main differences: **BYOK** (users supply their own AI key, never touches my server) and a **Socratic mode** where the AI only asks questions instead of giving answers. Spec'd (PROJECT.md / REQUIREMENTS.md / ROADMAP.md) and Next.js scaffold in place. Build paused — MDM Lab is the active priority.
 
 ### QualIQ
 **Status:** Concept · scope being recovered from old notes
